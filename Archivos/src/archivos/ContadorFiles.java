@@ -29,6 +29,22 @@ public class ContadorFiles {
         else
             contadorOtros++;
     }
+
+    public int getContadorTxt() {
+        return contadorTxt;
+    }
+
+    public int getContadorPdf() {
+        return contadorPdf;
+    }
+
+    public int getContadorJava() {
+        return contadorJava;
+    }
+
+    public int getContadorOtros() {
+        return contadorOtros;
+    }
     
     
 }
