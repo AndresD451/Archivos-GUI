@@ -4,6 +4,8 @@
  */
 package archivos;
 
+import javax.swing.SwingUtilities;
+
 /**
  *
  * @author user
@@ -14,7 +16,10 @@ public class Archivos {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        SwingUtilities.invokeLater(()-> {
+            GUI ventana = new GUI();
+            ventana.setVisible(true);
+        });
     }
     
 }
